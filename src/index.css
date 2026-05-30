@@ -1,0 +1,96 @@
+/* ── Global ── */
+body {
+  margin: 0;
+  background: #0f0f1a;
+}
+
+/* ── PlayersList ── */
+.players-page {
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-content: flex-start;
+}
+
+.players-title {
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-family: Georgia, serif;
+  letter-spacing: 4px;
+  margin-bottom: 16px;
+}
+
+/* ── Player Card ── */
+.player-card {
+  width: 220px;
+  border-radius: 16px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(135deg, #1a1a2e, #16213e) !important;
+  color: white !important;
+  border: none !important;
+  transition: transform 0.2s;
+}
+
+.player-card:hover {
+  transform: scale(1.04);
+}
+
+.player-card-img {
+  height: 200px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.player-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.player-name {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+}
+
+.player-jersey {
+  font-size: 0.9rem;
+}
+
+.player-details {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  line-height: 1.8;
+  color: #ccc !important;
+}/* ── Navbar ── */
+.app-navbar {
+  background: linear-gradient(90deg, #1a1a2e, #16213e);
+  border-bottom: 2px solid #e8b923;
+  padding: 12px 0;
+}
+
+.navbar-brand-text {
+  color: #e8b923 !important;
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav-link-text {
+  color: #ffffff !important;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  margin-left: 10px;
+  transition: color 0.2s;
+}
+
+.nav-link-text:hover {
+  color: #e8b923 !important;
+}
